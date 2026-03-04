@@ -12,6 +12,4 @@ The video shows:
 
 ## YouTube Video
 
-Insert the YouTube link below:
-
-PASTE YOUR YOUTUBE LINK HERE
+https://youtu.be/qj89DWoFMGI
